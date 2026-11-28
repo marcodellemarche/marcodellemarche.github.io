@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="800" viewBox="0 0 348 400" role="img" aria-label="francesca">
+<style>
+.paper{fill:#f3efe6}.ink{fill:none;stroke:#1f3a5f;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}.ink.fp{fill:#f3efe6}
+.thin{stroke-width:.9}.hair{stroke-width:.6}.axis{fill:none;stroke:#1f3a5f;stroke-width:.7;stroke-dasharray:10 3 2 3}.solid{fill:#1f3a5f}
+.cl{fill:#f3efe6;stroke:#1f3a5f;stroke-width:1.2}.cn{font:700 10px 'JetBrains Mono',ui-monospace,monospace;fill:#1f3a5f;text-anchor:middle}
+.lb{font:400 9px 'JetBrains Mono',ui-monospace,monospace;fill:#1f3a5f}.mid{text-anchor:middle}
+</style>
+<defs>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 V5" stroke="#1f3a5f" stroke-width=".7"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f3a5f"/></marker>
+</defs>
+<rect width="348" height="400" class="paper"></rect>
+<rect x="8" y="8" width="332" height="384" class="ink thin"></rect>
+<g transform="translate(14 16) scale(0.92)">
+<path d="M210 46 V340 H46 L52 346 H216 V52 Z" fill="url(#hatch)"></path>
+<rect x="40" y="40" width="170" height="300" class="ink fp"></rect>
+<path d="M40 64 H210 M52 52 H90 M150 52 H198" class="ink thin"></path>
+<path d="M52 84 H150 M52 98 H140 M52 112 H120" class="ink"></path>
+<rect x="52" y="128" width="146" height="84" class="ink thin"></rect><path d="M52 128 L198 212 M198 128 L52 212" class="ink hair"></path>
+<path d="M52 228 H198 M52 240 H186 M52 252 H194 M52 276 H120 M130 276 H198" class="ink hair"></path>
+<rect x="52" y="290" width="66" height="36" class="ink hair"></rect><rect x="132" y="290" width="66" height="36" class="ink hair"></rect>
+<path d="M258 92 A20 20 0 0 1 290 72 A24 24 0 0 1 330 92 A16 16 0 0 1 322 122 H262 A16 16 0 0 1 258 92 Z" class="ink fp"></path>
+<text x="292" y="106" class="lb mid">Sanity</text>
+<path d="M276 126 L216 168" class="ink thin" marker-end="url(#ar)"></path><text x="262" y="160" class="lb">webhook</text>
+<rect x="246" y="250" width="84" height="50" rx="4" class="ink fp"></rect><text x="288" y="279" class="lb mid">Workers</text>
+<path d="M244 274 H216" class="ink thin" marker-end="url(#ar)"></path>
+<path d="M288 328 V304" class="ink thin" marker-end="url(#ar)"></path>
+<rect x="258" y="330" width="60" height="22" class="ink hair"></rect><text x="288" y="345" class="lb mid">tests</text>
+<path d="M326 54 L318 70 M236 136 L246 148 M326 236 L318 250 M30 182 L52 170 M250 362 L258 352" class="ink hair"></path>
+<circle cx="330" cy="46" r="8" class="cl"></circle><text x="330" y="49.5" class="cn">1</text>
+<circle cx="230" cy="130" r="8" class="cl"></circle><text x="230" y="133.5" class="cn">2</text>
+<circle cx="330" cy="230" r="8" class="cl"></circle><text x="330" y="233.5" class="cn">3</text>
+<circle cx="24" cy="186" r="8" class="cl"></circle><text x="24" y="189.5" class="cn">4</text>
+<circle cx="244" cy="368" r="8" class="cl"></circle><text x="244" y="371.5" class="cn">5</text>
+</g>
+</svg>

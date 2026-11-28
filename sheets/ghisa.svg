@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="800" viewBox="0 0 348 400" role="img" aria-label="ghisa">
+<style>
+.paper{fill:#f3efe6}.ink{fill:none;stroke:#1f3a5f;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}.ink.fp{fill:#f3efe6}
+.thin{stroke-width:.9}.hair{stroke-width:.6}.axis{fill:none;stroke:#1f3a5f;stroke-width:.7;stroke-dasharray:10 3 2 3}.solid{fill:#1f3a5f}
+.cl{fill:#f3efe6;stroke:#1f3a5f;stroke-width:1.2}.cn{font:700 10px 'JetBrains Mono',ui-monospace,monospace;fill:#1f3a5f;text-anchor:middle}
+.lb{font:400 9px 'JetBrains Mono',ui-monospace,monospace;fill:#1f3a5f}.mid{text-anchor:middle}
+</style>
+<defs>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 V5" stroke="#1f3a5f" stroke-width=".7"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f3a5f"/></marker>
+</defs>
+<rect width="348" height="400" class="paper"></rect>
+<rect x="8" y="8" width="332" height="384" class="ink thin"></rect>
+<g transform="translate(14 16) scale(0.92)">
+<path d="M160 58 V300 A18 18 0 0 1 142 318 H46 L52 324 H148 A18 18 0 0 0 166 306 V64 Z" fill="url(#hatch)"></path>
+<rect x="40" y="40" width="120" height="278" rx="18" class="ink fp"></rect>
+<rect x="50" y="62" width="100" height="232" rx="4" class="ink thin"></rect>
+<path d="M84 51 H116" class="ink thin"></path>
+<path d="M76 168 C66 112 134 112 124 168" class="ink"></path>
+<path d="M87 160 C82 128 118 128 113 160" class="ink thin"></path>
+<circle cx="100" cy="176" r="28" class="ink fp"></circle>
+<path d="M82 198 L78 206 H122 L118 198" class="ink thin fp"></path>
+<path d="M60 214 H140 M60 230 H140 M60 246 H122" class="ink hair"></path>
+<path d="M100 74 V282" class="axis"></path>
+<ellipse cx="270" cy="110" rx="40" ry="12" class="ink"></ellipse>
+<path d="M230 110 V190 A40 12 0 0 0 310 190 V110" class="ink"></path>
+<text x="270" y="160" class="lb mid">Postgres</text>
+<path d="M166 132 H226" class="ink thin" marker-end="url(#ar)"></path>
+<path d="M226 168 H166" class="ink thin" marker-end="url(#ar)"></path>
+<rect x="236" y="250" width="70" height="44" class="ink thin"></rect><path d="M236 250 L271 276 L306 250" class="ink thin"></path>
+<path d="M30 112 H50 M196 98 V128 M318 92 L300 104 M318 246 L306 258 M30 230 H60 M180 30 L150 46" class="ink hair"></path>
+<circle cx="22" cy="112" r="8" class="cl"></circle><text x="22" y="115.5" class="cn">1</text>
+<circle cx="196" cy="90" r="8" class="cl"></circle><text x="196" y="93.5" class="cn">2</text>
+<circle cx="324" cy="86" r="8" class="cl"></circle><text x="324" y="89.5" class="cn">3</text>
+<circle cx="324" cy="240" r="8" class="cl"></circle><text x="324" y="243.5" class="cn">4</text>
+<circle cx="22" cy="230" r="8" class="cl"></circle><text x="22" y="233.5" class="cn">5</text>
+<circle cx="188" cy="26" r="8" class="cl"></circle><text x="188" y="29.5" class="cn">6</text>
+</g>
+</svg>
