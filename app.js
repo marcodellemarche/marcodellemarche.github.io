@@ -5,13 +5,13 @@
     en: {
       online: 'online', building: 'building', offs: 'off', meter: 'meter', light: 'light', lang: 'lang',
       selector: 'Article selector', sheet: 'sheet', for: 'for', stack: 'stack', status: 'status', year: 'year', where: 'where',
-      open: 'Open', read: 'Read',
+      open: 'Open', read: 'Read', play: 'Play',
       who: { me: 'me', family: 'family', friends: 'friends', grandma: 'grandma', gym: 'the gym', visitors: 'visitors', readers: 'readers' }
     },
     it: {
       online: 'online', building: 'in corso', offs: 'spenti', meter: 'contatore', light: 'luce', lang: 'lingua',
       selector: 'Selettore articoli', sheet: 'tavola', for: 'per', stack: 'tecnologie', status: 'stato', year: 'anno', where: 'dove',
-      open: 'Apri', read: 'Leggi',
+      open: 'Apri', read: 'Leggi', play: 'Gioca',
       who: { me: 'io', family: 'famiglia', friends: 'amici', grandma: 'nonna', gym: 'palestra', visitors: 'visitatori', readers: 'lettori' }
     }
   };
@@ -90,7 +90,7 @@
       ? [{ label: tt.read, href: p.articles[state.art].href, main: true, id: 'read' }]
       : p.links;
     var keys = links.length ? '<div class="keys">' + links.map(function (l) {
-      var label = l.label === 'open' ? tt.open : l.label;
+      var label = l.label === 'open' ? tt.open : l.label === 'play' ? tt.play : l.label;
       return '<a class="key' + (l.main ? ' cv' : '') + '"' + (l.id ? ' id="' + l.id + '"' : '') + ' href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(label) + '</a>';
     }).join('') + '</div>' : '';
     return '<div class="pocket"><div class="card"><div class="draw" data-sheet="' + p.sheet + '"></div><div class="info">' +

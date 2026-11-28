@@ -212,7 +212,14 @@
           "Altri sei approcci provati e archiviati: Rust, C, Zig, LLVM"
         ]
       ],
-      "links": []
+      "links": [
+        {
+          "label": "play",
+          "href": "https://palio.marcodellemarche.com",
+          "main": true
+        }
+      ],
+      "live": "https://palio.marcodellemarche.com"
     },
     {
       "id": "radiocrini",
