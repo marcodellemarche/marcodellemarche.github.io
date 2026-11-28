@@ -9,4 +9,4 @@
 3. `sheets/` has the technical sheet of each project, the same one at the top of its README.
 4. Every night `scripts/refresh.mjs` updates status and last push from GitHub and from the live links, and commits only if something changed.
 
-The CV lives in its own repo, at [cv.marcodellemarche.com](https://cv.marcodellemarche.com).
+The CV lives in its own repo, at [cv.marcodellemarche.com](https://marcodellemarche.com/cv/).
