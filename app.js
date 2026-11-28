@@ -64,9 +64,7 @@
       return '<div class="mod w2" data-mod="' + p.id + '">' + top + '<div class="knob">' + pos +
         '<button class="cap" id="cap" aria-label="' + esc(t().selector) + '"></button></div>' + foot + '</div>';
     }
-    var body = p.type === 'sock'
-      ? '<span class="sock"><span class="hole h1"></span><span class="hole h2"></span><span class="hole h3"></span><span class="plug"></span></span>'
-      : '<span class="flag"></span><span class="slot"><span class="lever"></span></span>';
+    var body = '<span class="flag"></span><span class="slot"><span class="lever"></span></span>';
     return '<button class="mod" data-mod="' + p.id + '" data-type="' + p.type + '" data-pick="' + p.id + '" data-rail="' + rail + '" aria-pressed="false" aria-label="' + esc(p.name) + '">' + top + body + foot + '</button>';
   }
 

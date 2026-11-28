@@ -273,7 +273,7 @@
     {
       "id": "ghisa",
       "rail": "web",
-      "type": "sock",
+      "type": "brk",
       "sheet": "ghisa",
       "no": "03",
       "name": "ghisa",
@@ -329,7 +329,7 @@
     {
       "id": "francesca",
       "rail": "web",
-      "type": "sock",
+      "type": "brk",
       "sheet": "francesca",
       "no": "08",
       "name": "francesca",
@@ -418,7 +418,7 @@
     {
       "id": "pages",
       "rail": "work",
-      "type": "sock",
+      "type": "brk",
       "sheet": "pages",
       "no": "06",
       "name": "pages",
@@ -479,7 +479,7 @@
     {
       "id": "snap",
       "rail": "work",
-      "type": "sock",
+      "type": "brk",
       "sheet": "snap",
       "no": "07",
       "name": "snap",
