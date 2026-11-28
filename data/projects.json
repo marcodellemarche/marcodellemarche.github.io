@@ -1,169 +1,570 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-28",
   "projects": [
     {
-      "id": "sibilla", "rail": "home", "type": "brk", "sheet": "sibilla", "no": "04", "name": "sibilla", "code": "GO",
-      "who": "me", "status": "building", "year": "2026", "stack": "Go / Postgres", "repo": "sibilla", "pushed": "2026-11-28",
-      "hl": { "en": "Your own Supabase, one command.", "it": "Il tuo Supabase, con un comando." },
-      "line": { "en": "A self-hosted platform: one command on a server, then as many isolated backends as you need.", "it": "Una piattaforma self-hosted: un comando sul server, poi tutti i backend isolati che servono." },
+      "id": "sibilla",
+      "rail": "home",
+      "type": "brk",
+      "sheet": "sibilla",
+      "no": "04",
+      "name": "sibilla",
+      "code": "GO",
+      "who": "me",
+      "status": "building",
+      "year": "2026",
+      "stack": "Go / Postgres",
+      "repo": "sibilla",
+      "pushed": "2026-11-28",
+      "hl": {
+        "en": "Your own Supabase, one command.",
+        "it": "Il tuo Supabase, con un comando."
+      },
+      "line": {
+        "en": "A self-hosted platform: one command on a server, then as many isolated backends as you need.",
+        "it": "Una piattaforma self-hosted: un comando sul server, poi tutti i backend isolati che servono."
+      },
       "notes": [
-        ["One command to install it on a server", "Un comando per installarla su un server"],
-        ["Each project is isolated, with its own Postgres", "Ogni progetto è isolato, con il suo Postgres"],
-        ["Auth, API, realtime, storage, functions and Studio from the official images", "Auth, API, realtime, storage, funzioni e Studio dalle immagini ufficiali"],
-        ["The supabase CLI works against it unchanged", "La CLI di supabase funziona così com'è"],
-        ["Signed releases, and a failed upgrade rolls itself back", "Release firmate, e un aggiornamento fallito torna indietro da solo"],
-        ["Continuous encrypted backups", "Backup cifrati continui"]
+        [
+          "One command to install it on a server",
+          "Un comando per installarla su un server"
+        ],
+        [
+          "Each project is isolated, with its own Postgres",
+          "Ogni progetto è isolato, con il suo Postgres"
+        ],
+        [
+          "Auth, API, realtime, storage, functions and Studio from the official images",
+          "Auth, API, realtime, storage, funzioni e Studio dalle immagini ufficiali"
+        ],
+        [
+          "The supabase CLI works against it unchanged",
+          "La CLI di supabase funziona così com'è"
+        ],
+        [
+          "Signed releases, and a failed upgrade rolls itself back",
+          "Release firmate, e un aggiornamento fallito torna indietro da solo"
+        ],
+        [
+          "Continuous encrypted backups",
+          "Backup cifrati continui"
+        ]
       ],
       "links": [
-        { "label": "Tour", "href": "https://marcodellemarche.github.io/sibilla/", "main": true },
-        { "label": "Repo", "href": "https://github.com/marcodellemarche/sibilla" }
+        {
+          "label": "Tour",
+          "href": "https://marcodellemarche.github.io/sibilla/",
+          "main": true
+        },
+        {
+          "label": "Repo",
+          "href": "https://github.com/marcodellemarche/sibilla"
+        }
       ]
     },
     {
-      "id": "brain", "rail": "home", "type": "brk", "sheet": "brain", "no": "05", "name": "brain", "code": "PY",
-      "who": "me", "status": "building", "year": "2026", "stack": "Python / Hermes", "repo": "second-brain", "pushed": "2026-11-01",
-      "hl": { "en": "Built assuming a prompt injection will eventually win.", "it": "Progettato dando per scontato che prima o poi una prompt injection riesca." },
-      "line": { "en": "A self-hosted assistant over a Markdown vault. The question is not how to stop the model, but what it can do afterwards.", "it": "Un assistente self-hosted sopra un archivio di note in Markdown. La domanda non è come fermare il modello, ma cosa può fare dopo." },
+      "id": "brain",
+      "rail": "home",
+      "type": "brk",
+      "sheet": "brain",
+      "no": "05",
+      "name": "brain",
+      "code": "PY",
+      "who": "me",
+      "status": "building",
+      "year": "2026",
+      "stack": "Python / Hermes",
+      "repo": "second-brain",
+      "pushed": "2026-11-28",
+      "hl": {
+        "en": "Built assuming a prompt injection will eventually win.",
+        "it": "Progettato dando per scontato che prima o poi una prompt injection riesca."
+      },
+      "line": {
+        "en": "A self-hosted assistant over a Markdown vault. The question is not how to stop the model, but what it can do afterwards.",
+        "it": "Un assistente self-hosted sopra un archivio di note in Markdown. La domanda non è come fermare il modello, ma cosa può fare dopo."
+      },
       "notes": [
-        ["The model sees the vault read-only", "Il modello vede le note in sola lettura"],
-        ["brain_tools is the only writer and the only one with credentials", "Solo brain_tools scrive, e solo lui ha le credenziali"],
-        ["Every write is a git commit, and can be undone", "Ogni scrittura è un commit git, e si può annullare"],
-        ["After reading untrusted and private content, going out needs an approval", "Dopo aver letto contenuti non fidati e privati, per uscire serve un'approvazione"],
-        ["No published ports, internet only through an allowlist", "Nessuna porta aperta, internet solo verso indirizzi permessi"],
-        ["Talks on Telegram or Slack, works on its own at night", "Parla su Telegram o Slack, lavora da solo di notte"]
-      ],
-      "links": [{ "label": "Repo", "href": "https://github.com/marcodellemarche/second-brain" }]
-    },
-    {
-      "id": "homelab", "rail": "home", "type": "brk", "sheet": "homelab", "no": "10", "name": "homelab", "code": "ZFS",
-      "who": "family", "status": "online", "year": "2026", "stack": "Debian / ZFS / Docker", "repo": null,
-      "hl": { "en": "A used office PC that runs the family cloud.", "it": "Un PC da ufficio usato che fa da cloud di famiglia." },
-      "line": { "en": "Photos, films, passwords and files at home, instead of in paid subscriptions.", "it": "Foto, film, password e file in casa, invece che in abbonamenti a pagamento." },
-      "notes": [
-        ["A used HP ProDesk for 150 €, the whole build under 500 €", "Un HP ProDesk usato da 150 €, tutto sotto i 500 €"],
-        ["Three 4 TB disks in ZFS RAIDZ1: 8 TB usable", "Tre dischi da 4 TB in ZFS RAIDZ1: 8 TB utili"],
-        ["System and databases on the NVMe drive", "Sistema e database sull'SSD NVMe"],
-        ["Immich for photos, Jellyfin for films, Vaultwarden for passwords, Nextcloud for files", "Immich per le foto, Jellyfin per i film, Vaultwarden per le password, Nextcloud per i file"],
-        ["One login for every service", "Un solo login per tutti i servizi"],
-        ["Encrypted backup to Cubbit every night, a restore test every month", "Backup cifrato su Cubbit ogni notte, una prova di ripristino ogni mese"]
-      ],
-      "links": []
-    },
-    {
-      "id": "palio", "rail": "workshop", "type": "brk", "sheet": "palio", "no": "01", "name": "palio", "code": "RS",
-      "who": "Fabriano", "status": "building", "year": "2026", "stack": "Rust / Ottetto", "repo": null,
-      "hl": { "en": "A language of its own, compiled to a Game Boy Color ROM.", "it": "Un linguaggio tutto suo, compilato in una ROM per Game Boy Color." },
-      "line": { "en": "An arcade game about the Sfida del Maglio of the Palio di Fabriano, made to run on a real cartridge.", "it": "Un gioco arcade sulla Sfida del Maglio del Palio di Fabriano, fatto per girare su una cartuccia vera." },
-      "notes": [
-        ["Ottetto, a small language of our own", "Ottetto, un piccolo linguaggio nostro"],
-        ["ottc, a compiler written in Rust, turns it straight into a ROM", "ottc, un compilatore scritto in Rust, lo trasforma direttamente in una ROM"],
-        ["A 512 KB ROM, checked on a cycle-accurate emulator", "Una ROM da 512 KB, verificata su un emulatore preciso al ciclo"],
-        ["Made for a real cartridge", "Fatta per una cartuccia vera"],
-        ["Plays on a Game Boy Color", "Si gioca su un Game Boy Color"],
-        ["Six other approaches tried and archived: Rust, C, Zig, LLVM", "Altri sei approcci provati e archiviati: Rust, C, Zig, LLVM"]
-      ],
-      "links": []
-    },
-    {
-      "id": "radiocrini", "rail": "workshop", "type": "brk", "sheet": "radiocrini", "no": "02", "name": "radiocrini", "code": "ESP",
-      "who": "grandma", "status": "building", "year": "2026", "stack": "ESP32-S3 / Python", "repo": null,
-      "hl": { "en": "A voice assistant built for one person.", "it": "Un assistente vocale fatto per una persona sola." },
-      "line": { "en": "Homemade for grandma, who lives in another house: no screen, no app, just a radio that answers.", "it": "Fatto in casa per la nonna, che vive in un'altra casa: niente schermo, niente app, solo una radio che risponde." },
-      "notes": [
-        ["Press the button and speak, or say \"Ehi Crini\"", "Premi il tasto e parli, oppure dici \"Ehi Crini\""],
-        ["No screen: a ring of lights shows when it listens, thinks and speaks", "Niente schermo: un anello di luci mostra quando ascolta, pensa e parla"],
-        ["An ESP32-S3 in a 3D printed case, on an encrypted connection to the homelab", "Un ESP32-S3 in un case stampato in 3D, collegato all'homelab con una connessione cifrata"],
-        ["On the homelab: speech to text, the language model, a voice back", "Sull'homelab: trascrizione, modello linguistico, voce di risposta"],
-        ["Medicine reminders at fixed times, never decided by the model", "Promemoria delle medicine a orari fissi, mai decisi dal modello"],
-        ["Say \"chiama Marco\" and it calls me", "Dici \"chiama Marco\" e mi chiama"]
-      ],
-      "links": []
-    },
-    {
-      "id": "ghisa", "rail": "web", "type": "sock", "sheet": "ghisa", "no": "03", "name": "ghisa", "code": "PWA",
-      "who": "gym", "status": "online", "year": "2026", "stack": "React / Supabase", "repo": null, "live": "https://ghisa.marcodellemarche.com",
-      "hl": { "en": "Log a workout in a few taps, even offline.", "it": "Segni un allenamento in pochi tocchi, anche offline." },
-      "line": { "en": "A gym tracker for people who already train.", "it": "Un diario della palestra per chi si allena già." },
-      "notes": [
-        ["Works fully offline, the phone is the first copy of the data", "Funziona del tutto offline, la prima copia dei dati è sul telefono"],
-        ["Syncs when the connection comes back", "Si sincronizza quando torna la connessione"],
-        ["Everyone sees only their own data", "Ognuno vede solo i propri dati"],
-        ["Sign in by magic link, no password", "Accesso con un link via email, senza password"],
-        ["Logged workouts never change, even if you edit the routine", "Gli allenamenti registrati non cambiano, anche se modifichi la scheda"],
-        ["Installs on the phone, in Italian and English", "Si installa sul telefono, in italiano e in inglese"]
-      ],
-      "links": [{ "label": "open", "href": "https://ghisa.marcodellemarche.com", "main": true }]
-    },
-    {
-      "id": "francesca", "rail": "web", "type": "sock", "sheet": "francesca", "no": "08", "name": "francesca", "code": "WEB",
-      "who": "Francesca", "status": "online", "year": "2025", "stack": "Next.js / Sanity", "repo": null, "live": "https://francescaferretti.it",
-      "hl": { "en": "She edits it, the site rebuilds itself.", "it": "Lei lo modifica, il sito si rigenera da solo." },
-      "line": { "en": "The site of Francesca Ferretti, naturopath.", "it": "Il sito di Francesca Ferretti, naturopata." },
-      "notes": [
-        ["All the content lives in Sanity, and she edits it herself", "Tutti i contenuti stanno in Sanity, e li modifica lei"],
-        ["Publish, a webhook fires, the page regenerates", "Pubblica, parte un webhook, la pagina si rigenera"],
-        ["Next.js on Cloudflare Workers", "Next.js su Cloudflare Workers"],
-        ["A test fails if texts, prices or photos end up in the code", "Un test fallisce se testi, prezzi o foto finiscono nel codice"],
-        ["Tests run before every deploy, or nothing ships", "I test girano prima di ogni pubblicazione, altrimenti non esce niente"]
-      ],
-      "links": [{ "label": "open", "href": "https://francescaferretti.it", "main": true }]
-    },
-    {
-      "id": "bologna", "rail": "web", "type": "brk", "sheet": "bologna", "no": "09", "name": "bologna", "code": "WEB",
-      "who": "visitors", "status": "off", "year": "2022", "stack": "SvelteKit", "repo": null,
-      "hl": { "en": "Bologna, explained in Markdown.", "it": "Bologna, spiegata in Markdown." },
-      "line": { "en": "A guide to the city, one article per topic.", "it": "Una guida alla città, un articolo per argomento." },
-      "notes": [
-        ["Every topic is an article written in Markdown", "Ogni argomento è un articolo scritto in Markdown"],
-        ["Built with SvelteKit as a static site", "Fatto con SvelteKit come sito statico"],
-        ["Offline now: to bring back, or to archive", "Ora è offline: da rimettere su, o da archiviare"]
-      ],
-      "links": []
-    },
-    {
-      "id": "pages", "rail": "work", "type": "sock", "sheet": "pages", "no": "06", "name": "pages", "code": "S3",
-      "who": "Cubbit", "status": "online", "year": "2026", "stack": "Go / S3", "repo": "cubbit-pages", "live": "https://s3.cubbit.eu/pages/index.html", "pushed": "2026-10-05",
-      "hl": { "en": "Static sites on S3, encrypted in the browser.", "it": "Siti statici su S3, cifrati nel browser." },
-      "line": { "en": "A command line tool to publish a static site on Cubbit.", "it": "Uno strumento da riga di comando per pubblicare un sito statico su Cubbit." },
-      "notes": [
-        ["A folder of static files", "Una cartella di file statici"],
-        ["One command: cubbit-pages deploy", "Un comando: cubbit-pages deploy"],
-        ["AES-256-GCM, encrypted before it leaves the laptop", "AES-256-GCM, cifrato prima di lasciare il portatile"],
-        ["Only index.html stays in clear: the login page", "Solo index.html resta in chiaro: è la pagina di login"],
-        ["The browser decrypts each page straight from the bucket", "Il browser decifra ogni pagina direttamente dal bucket"],
-        ["No backend, no npm dependencies, a GitHub Action included", "Niente backend, nessuna dipendenza npm, una GitHub Action inclusa"]
+        [
+          "The model sees the vault read-only",
+          "Il modello vede le note in sola lettura"
+        ],
+        [
+          "brain_tools is the only writer and the only one with credentials",
+          "Solo brain_tools scrive, e solo lui ha le credenziali"
+        ],
+        [
+          "Every write is a git commit, and can be undone",
+          "Ogni scrittura è un commit git, e si può annullare"
+        ],
+        [
+          "After reading untrusted and private content, going out needs an approval",
+          "Dopo aver letto contenuti non fidati e privati, per uscire serve un'approvazione"
+        ],
+        [
+          "No published ports, internet only through an allowlist",
+          "Nessuna porta aperta, internet solo verso indirizzi permessi"
+        ],
+        [
+          "Talks on Telegram or Slack, works on its own at night",
+          "Parla su Telegram o Slack, lavora da solo di notte"
+        ]
       ],
       "links": [
-        { "label": "Demo", "href": "https://s3.cubbit.eu/pages/index.html", "main": true },
-        { "label": "Repo", "href": "https://github.com/marcodellemarche/cubbit-pages" }
+        {
+          "label": "Repo",
+          "href": "https://github.com/marcodellemarche/second-brain"
+        }
       ]
     },
     {
-      "id": "snap", "rail": "work", "type": "sock", "sheet": "snap", "no": "07", "name": "snap", "code": "S3",
-      "who": "Cubbit", "status": "online", "year": "2026", "stack": "Go / Chrome / S3", "repo": null, "live": "https://snap.s3.cubbit.eu/index.html",
-      "hl": { "en": "A website archive on a timeline.", "it": "Un archivio di siti web su una linea del tempo." },
-      "line": { "en": "Snapshots of any website, stored on Cubbit and browsable by date.", "it": "Istantanee di qualsiasi sito, salvate su Cubbit e consultabili per data." },
+      "id": "homelab",
+      "rail": "home",
+      "type": "brk",
+      "sheet": "homelab",
+      "no": "10",
+      "name": "homelab",
+      "code": "ZFS",
+      "who": "family",
+      "status": "online",
+      "year": "2026",
+      "stack": "Debian / ZFS / Docker",
+      "repo": null,
+      "hl": {
+        "en": "A used office PC that runs the family cloud.",
+        "it": "Un PC da ufficio usato che fa da cloud di famiglia."
+      },
+      "line": {
+        "en": "Photos, films, passwords and files at home, instead of in paid subscriptions.",
+        "it": "Foto, film, password e file in casa, invece che in abbonamenti a pagamento."
+      },
       "notes": [
-        ["Headless Chrome, so JavaScript pages work too", "Chrome senza interfaccia, così funzionano anche le pagine in JavaScript"],
-        ["Falls back to a plain HTTP crawl for static sites", "Per i siti statici basta una semplice scansione HTTP"],
-        ["Every snapshot complete and navigable, on S3 by timestamp", "Ogni istantanea è completa e navigabile, su S3 per data e ora"],
-        ["A timeline in the browser to move between versions", "Una linea del tempo nel browser per passare da una versione all'altra"],
-        ["One binary for Linux, macOS and Windows", "Un solo eseguibile per Linux, macOS e Windows"]
+        [
+          "A used HP ProDesk for 150 €, the whole build under 500 €",
+          "Un HP ProDesk usato da 150 €, tutto sotto i 500 €"
+        ],
+        [
+          "Three 4 TB disks in ZFS RAIDZ1: 8 TB usable",
+          "Tre dischi da 4 TB in ZFS RAIDZ1: 8 TB utili"
+        ],
+        [
+          "System and databases on the NVMe drive",
+          "Sistema e database sull'SSD NVMe"
+        ],
+        [
+          "Immich for photos, Jellyfin for films, Vaultwarden for passwords, Nextcloud for files",
+          "Immich per le foto, Jellyfin per i film, Vaultwarden per le password, Nextcloud per i file"
+        ],
+        [
+          "One login for every service",
+          "Un solo login per tutti i servizi"
+        ],
+        [
+          "Encrypted backup to Cubbit every night, a restore test every month",
+          "Backup cifrato su Cubbit ogni notte, una prova di ripristino ogni mese"
+        ]
       ],
-      "links": [{ "label": "open", "href": "https://snap.s3.cubbit.eu/index.html", "main": true }]
+      "links": []
     },
     {
-      "id": "writing", "rail": "work", "type": "knob", "sheet": "postgres", "no": "11", "name": "postgres", "code": "PG",
-      "who": "readers", "status": "published", "year": "-", "stack": "PostgreSQL", "repo": null,
-      "hl": { "en": "Four articles from running PostgreSQL at Cubbit.", "it": "Quattro articoli dall'esperienza con PostgreSQL in Cubbit." },
-      "line": { "en": "Published on the Cubbit blog on Medium.", "it": "Pubblicati sul blog di Cubbit su Medium." },
+      "id": "palio",
+      "rail": "workshop",
+      "type": "brk",
+      "sheet": "palio",
+      "no": "01",
+      "name": "palio",
+      "code": "RS",
+      "who": "Fabriano",
+      "status": "building",
+      "year": "2026",
+      "stack": "Rust / Ottetto",
+      "repo": null,
+      "hl": {
+        "en": "A language of its own, compiled to a Game Boy Color ROM.",
+        "it": "Un linguaggio tutto suo, compilato in una ROM per Game Boy Color."
+      },
+      "line": {
+        "en": "An arcade game about the Sfida del Maglio of the Palio di Fabriano, made to run on a real cartridge.",
+        "it": "Un gioco arcade sulla Sfida del Maglio del Palio di Fabriano, fatto per girare su una cartuccia vera."
+      },
+      "notes": [
+        [
+          "Ottetto, a small language of our own",
+          "Ottetto, un piccolo linguaggio nostro"
+        ],
+        [
+          "ottc, a compiler written in Rust, turns it straight into a ROM",
+          "ottc, un compilatore scritto in Rust, lo trasforma direttamente in una ROM"
+        ],
+        [
+          "A 512 KB ROM, checked on a cycle-accurate emulator",
+          "Una ROM da 512 KB, verificata su un emulatore preciso al ciclo"
+        ],
+        [
+          "Made for a real cartridge",
+          "Fatta per una cartuccia vera"
+        ],
+        [
+          "Plays on a Game Boy Color",
+          "Si gioca su un Game Boy Color"
+        ],
+        [
+          "Six other approaches tried and archived: Rust, C, Zig, LLVM",
+          "Altri sei approcci provati e archiviati: Rust, C, Zig, LLVM"
+        ]
+      ],
+      "links": []
+    },
+    {
+      "id": "radiocrini",
+      "rail": "workshop",
+      "type": "brk",
+      "sheet": "radiocrini",
+      "no": "02",
+      "name": "radiocrini",
+      "code": "ESP",
+      "who": "grandma",
+      "status": "building",
+      "year": "2026",
+      "stack": "ESP32-S3 / Python",
+      "repo": null,
+      "hl": {
+        "en": "A voice assistant built for one person.",
+        "it": "Un assistente vocale fatto per una persona sola."
+      },
+      "line": {
+        "en": "Homemade for grandma, who lives in another house: no screen, no app, just a radio that answers.",
+        "it": "Fatto in casa per la nonna, che vive in un'altra casa: niente schermo, niente app, solo una radio che risponde."
+      },
+      "notes": [
+        [
+          "Press the button and speak, or say \"Ehi Crini\"",
+          "Premi il tasto e parli, oppure dici \"Ehi Crini\""
+        ],
+        [
+          "No screen: a ring of lights shows when it listens, thinks and speaks",
+          "Niente schermo: un anello di luci mostra quando ascolta, pensa e parla"
+        ],
+        [
+          "An ESP32-S3 in a 3D printed case, on an encrypted connection to the homelab",
+          "Un ESP32-S3 in un case stampato in 3D, collegato all'homelab con una connessione cifrata"
+        ],
+        [
+          "On the homelab: speech to text, the language model, a voice back",
+          "Sull'homelab: trascrizione, modello linguistico, voce di risposta"
+        ],
+        [
+          "Medicine reminders at fixed times, never decided by the model",
+          "Promemoria delle medicine a orari fissi, mai decisi dal modello"
+        ],
+        [
+          "Say \"chiama Marco\" and it calls me",
+          "Dici \"chiama Marco\" e mi chiama"
+        ]
+      ],
+      "links": []
+    },
+    {
+      "id": "ghisa",
+      "rail": "web",
+      "type": "sock",
+      "sheet": "ghisa",
+      "no": "03",
+      "name": "ghisa",
+      "code": "PWA",
+      "who": "gym",
+      "status": "online",
+      "year": "2026",
+      "stack": "React / Supabase",
+      "repo": null,
+      "live": "https://ghisa.marcodellemarche.com",
+      "hl": {
+        "en": "Log a workout in a few taps, even offline.",
+        "it": "Segni un allenamento in pochi tocchi, anche offline."
+      },
+      "line": {
+        "en": "A gym tracker for people who already train.",
+        "it": "Un diario della palestra per chi si allena già."
+      },
+      "notes": [
+        [
+          "Works fully offline, the phone is the first copy of the data",
+          "Funziona del tutto offline, la prima copia dei dati è sul telefono"
+        ],
+        [
+          "Syncs when the connection comes back",
+          "Si sincronizza quando torna la connessione"
+        ],
+        [
+          "Everyone sees only their own data",
+          "Ognuno vede solo i propri dati"
+        ],
+        [
+          "Sign in by magic link, no password",
+          "Accesso con un link via email, senza password"
+        ],
+        [
+          "Logged workouts never change, even if you edit the routine",
+          "Gli allenamenti registrati non cambiano, anche se modifichi la scheda"
+        ],
+        [
+          "Installs on the phone, in Italian and English",
+          "Si installa sul telefono, in italiano e in inglese"
+        ]
+      ],
+      "links": [
+        {
+          "label": "open",
+          "href": "https://ghisa.marcodellemarche.com",
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "francesca",
+      "rail": "web",
+      "type": "sock",
+      "sheet": "francesca",
+      "no": "08",
+      "name": "francesca",
+      "code": "WEB",
+      "who": "Francesca",
+      "status": "online",
+      "year": "2025",
+      "stack": "Next.js / Sanity",
+      "repo": null,
+      "live": "https://francescaferretti.it",
+      "hl": {
+        "en": "She edits it, the site rebuilds itself.",
+        "it": "Lei lo modifica, il sito si rigenera da solo."
+      },
+      "line": {
+        "en": "The site of Francesca Ferretti, naturopath.",
+        "it": "Il sito di Francesca Ferretti, naturopata."
+      },
+      "notes": [
+        [
+          "All the content lives in Sanity, and she edits it herself",
+          "Tutti i contenuti stanno in Sanity, e li modifica lei"
+        ],
+        [
+          "Publish, a webhook fires, the page regenerates",
+          "Pubblica, parte un webhook, la pagina si rigenera"
+        ],
+        [
+          "Next.js on Cloudflare Workers",
+          "Next.js su Cloudflare Workers"
+        ],
+        [
+          "A test fails if texts, prices or photos end up in the code",
+          "Un test fallisce se testi, prezzi o foto finiscono nel codice"
+        ],
+        [
+          "Tests run before every deploy, or nothing ships",
+          "I test girano prima di ogni pubblicazione, altrimenti non esce niente"
+        ]
+      ],
+      "links": [
+        {
+          "label": "open",
+          "href": "https://francescaferretti.it",
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "bologna",
+      "rail": "web",
+      "type": "brk",
+      "sheet": "bologna",
+      "no": "09",
+      "name": "bologna",
+      "code": "WEB",
+      "who": "visitors",
+      "status": "off",
+      "year": "2022",
+      "stack": "SvelteKit",
+      "repo": null,
+      "hl": {
+        "en": "Bologna, explained in Markdown.",
+        "it": "Bologna, spiegata in Markdown."
+      },
+      "line": {
+        "en": "A guide to the city, one article per topic.",
+        "it": "Una guida alla città, un articolo per argomento."
+      },
+      "notes": [
+        [
+          "Every topic is an article written in Markdown",
+          "Ogni argomento è un articolo scritto in Markdown"
+        ],
+        [
+          "Built with SvelteKit as a static site",
+          "Fatto con SvelteKit come sito statico"
+        ],
+        [
+          "Offline now: to bring back, or to archive",
+          "Ora è offline: da rimettere su, o da archiviare"
+        ]
+      ],
+      "links": []
+    },
+    {
+      "id": "pages",
+      "rail": "work",
+      "type": "sock",
+      "sheet": "pages",
+      "no": "06",
+      "name": "pages",
+      "code": "S3",
+      "who": "Cubbit",
+      "status": "online",
+      "year": "2026",
+      "stack": "Go / S3",
+      "repo": "cubbit-pages",
+      "live": "https://s3.cubbit.eu/pages/index.html",
+      "pushed": "2026-11-28",
+      "hl": {
+        "en": "Static sites on S3, encrypted in the browser.",
+        "it": "Siti statici su S3, cifrati nel browser."
+      },
+      "line": {
+        "en": "A command line tool to publish a static site on Cubbit.",
+        "it": "Uno strumento da riga di comando per pubblicare un sito statico su Cubbit."
+      },
+      "notes": [
+        [
+          "A folder of static files",
+          "Una cartella di file statici"
+        ],
+        [
+          "One command: cubbit-pages deploy",
+          "Un comando: cubbit-pages deploy"
+        ],
+        [
+          "AES-256-GCM, encrypted before it leaves the laptop",
+          "AES-256-GCM, cifrato prima di lasciare il portatile"
+        ],
+        [
+          "Only index.html stays in clear: the login page",
+          "Solo index.html resta in chiaro: è la pagina di login"
+        ],
+        [
+          "The browser decrypts each page straight from the bucket",
+          "Il browser decifra ogni pagina direttamente dal bucket"
+        ],
+        [
+          "No backend, no npm dependencies, a GitHub Action included",
+          "Niente backend, nessuna dipendenza npm, una GitHub Action inclusa"
+        ]
+      ],
+      "links": [
+        {
+          "label": "Demo",
+          "href": "https://s3.cubbit.eu/pages/index.html",
+          "main": true
+        },
+        {
+          "label": "Repo",
+          "href": "https://github.com/marcodellemarche/cubbit-pages"
+        }
+      ]
+    },
+    {
+      "id": "snap",
+      "rail": "work",
+      "type": "sock",
+      "sheet": "snap",
+      "no": "07",
+      "name": "snap",
+      "code": "S3",
+      "who": "Cubbit",
+      "status": "online",
+      "year": "2026",
+      "stack": "Go / Chrome / S3",
+      "repo": null,
+      "live": "https://snap.s3.cubbit.eu/index.html",
+      "hl": {
+        "en": "A website archive on a timeline.",
+        "it": "Un archivio di siti web su una linea del tempo."
+      },
+      "line": {
+        "en": "Snapshots of any website, stored on Cubbit and browsable by date.",
+        "it": "Istantanee di qualsiasi sito, salvate su Cubbit e consultabili per data."
+      },
+      "notes": [
+        [
+          "Headless Chrome, so JavaScript pages work too",
+          "Chrome senza interfaccia, così funzionano anche le pagine in JavaScript"
+        ],
+        [
+          "Falls back to a plain HTTP crawl for static sites",
+          "Per i siti statici basta una semplice scansione HTTP"
+        ],
+        [
+          "Every snapshot complete and navigable, on S3 by timestamp",
+          "Ogni istantanea è completa e navigabile, su S3 per data e ora"
+        ],
+        [
+          "A timeline in the browser to move between versions",
+          "Una linea del tempo nel browser per passare da una versione all'altra"
+        ],
+        [
+          "One binary for Linux, macOS and Windows",
+          "Un solo eseguibile per Linux, macOS e Windows"
+        ]
+      ],
+      "links": [
+        {
+          "label": "open",
+          "href": "https://snap.s3.cubbit.eu/index.html",
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "rail": "work",
+      "type": "knob",
+      "sheet": "postgres",
+      "no": "11",
+      "name": "postgres",
+      "code": "PG",
+      "who": "readers",
+      "status": "published",
+      "year": "-",
+      "stack": "PostgreSQL",
+      "repo": null,
+      "hl": {
+        "en": "Four articles from running PostgreSQL at Cubbit.",
+        "it": "Quattro articoli dall'esperienza con PostgreSQL in Cubbit."
+      },
+      "line": {
+        "en": "Published on the Cubbit blog on Medium.",
+        "it": "Pubblicati sul blog di Cubbit su Medium."
+      },
       "notes": [],
       "links": [],
       "articles": [
-        { "label": "IDX", "title": "Optimizing PostgreSQL queries: index best practices and techniques", "href": "https://medium.com/cubbit/optimizing-postgresql-queries-index-best-practices-techniques-81c25615a84e" },
-        { "label": "PRT", "title": "Table partitioning in PostgreSQL: performance and bloat", "href": "https://medium.com/cubbit/table-partitioning-in-postgresql-performance-bloat-7c248dd2d604" },
-        { "label": "VAC", "title": "Autovacuum in PostgreSQL", "href": "https://medium.com/cubbit/autovacuum-in-postgresql-database-472679e678d3" },
-        { "label": "WAL", "title": "PostgreSQL WAL, replication, checkpoints", "href": "https://medium.com/cubbit/postgresql-wal-replication-checkpoints-6681b8e0a0f1" }
+        {
+          "label": "IDX",
+          "title": "Optimizing PostgreSQL queries: index best practices and techniques",
+          "href": "https://medium.com/cubbit/optimizing-postgresql-queries-index-best-practices-techniques-81c25615a84e"
+        },
+        {
+          "label": "PRT",
+          "title": "Table partitioning in PostgreSQL: performance and bloat",
+          "href": "https://medium.com/cubbit/table-partitioning-in-postgresql-performance-bloat-7c248dd2d604"
+        },
+        {
+          "label": "VAC",
+          "title": "Autovacuum in PostgreSQL",
+          "href": "https://medium.com/cubbit/autovacuum-in-postgresql-database-472679e678d3"
+        },
+        {
+          "label": "WAL",
+          "title": "PostgreSQL WAL, replication, checkpoints",
+          "href": "https://medium.com/cubbit/postgresql-wal-replication-checkpoints-6681b8e0a0f1"
+        }
       ]
     }
   ]
