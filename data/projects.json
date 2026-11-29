@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "projects": [
     {
       "id": "sibilla",
@@ -14,7 +14,7 @@
       "year": "2026",
       "stack": "Go / Postgres",
       "repo": "sibilla",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "hl": {
         "en": "Your own Supabase, one command.",
         "it": "Il tuo Supabase, con un comando."
@@ -174,7 +174,7 @@
       "name": "palio",
       "code": "RS",
       "who": "Fabriano",
-      "status": "building",
+      "status": "online",
       "year": "2026",
       "stack": "Rust / Ottetto",
       "repo": null,
