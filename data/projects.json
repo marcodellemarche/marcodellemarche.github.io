@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "projects": [
     {
       "id": "sibilla",
@@ -74,7 +74,7 @@
       "year": "2026",
       "stack": "Python / Hermes",
       "repo": "second-brain",
-      "pushed": "2026-11-28",
+      "pushed": "2026-12-07",
       "hl": {
         "en": "Built assuming a prompt injection will eventually win.",
         "it": "Progettato dando per scontato che prima o poi una prompt injection riesca."
