@@ -1,8 +1,6 @@
 # Fonts
 
-All fonts here are under the SIL Open Font License 1.1, downloaded from Google Fonts (Latin subset only).
+Downloaded from Google Fonts, Latin subset only.
 
-- Barlow Condensed, by Jeremy Tribby
-- JetBrains Mono, by JetBrains
-- Archivo, by Omnibus-Type
-- Silkscreen, by Jason Kottke
+- Inter Tight, by Rasmus Andersson, SIL Open Font License 1.1
+- Special Elite, by Astigmatic, Apache License 2.0

@@ -4,6 +4,9 @@
     {
       "id": "sibilla",
       "rail": "home",
+      "doors": [
+        "hello"
+      ],
       "type": "brk",
       "sheet": "sibilla",
       "no": "04",
@@ -65,6 +68,9 @@
     {
       "id": "brain",
       "rail": "home",
+      "doors": [
+        "hello"
+      ],
       "type": "brk",
       "sheet": "brain",
       "no": "05",
@@ -121,6 +127,9 @@
     {
       "id": "homelab",
       "rail": "home",
+      "doors": [
+        "friends"
+      ],
       "type": "brk",
       "sheet": "homelab",
       "no": "10",
@@ -172,6 +181,10 @@
     {
       "id": "palio",
       "rail": "workshop",
+      "doors": [
+        "friends",
+        "hello"
+      ],
       "type": "brk",
       "sheet": "palio",
       "no": "01",
@@ -279,6 +292,9 @@
     {
       "id": "ghisa",
       "rail": "web",
+      "doors": [
+        "friends"
+      ],
       "type": "brk",
       "sheet": "ghisa",
       "no": "03",
@@ -427,6 +443,9 @@
     {
       "id": "pages",
       "rail": "work",
+      "doors": [
+        "hello"
+      ],
       "type": "brk",
       "sheet": "pages",
       "no": "06",
@@ -542,6 +561,9 @@
     {
       "id": "writing",
       "rail": "work",
+      "doors": [
+        "hello"
+      ],
       "type": "knob",
       "sheet": "postgres",
       "no": "11",
