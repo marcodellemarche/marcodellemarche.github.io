@@ -14,6 +14,7 @@
       "year": "2026",
       "stack": "Go / Postgres",
       "repo": "sibilla",
+      "private": false,
       "pushed": "2026-12-01",
       "hl": {
         "en": "Your own Supabase, one command.",
@@ -74,6 +75,7 @@
       "year": "2026",
       "stack": "Python / Hermes",
       "repo": "second-brain",
+      "private": false,
       "pushed": "2026-12-07",
       "hl": {
         "en": "Built assuming a prompt injection will eventually win.",
@@ -126,9 +128,11 @@
       "code": "ZFS",
       "who": "family",
       "status": "online",
+      "pinned": "online",
       "year": "2026",
       "stack": "Debian / ZFS / Docker",
-      "repo": null,
+      "repo": "homelab",
+      "private": true,
       "hl": {
         "en": "A used office PC that runs the family cloud.",
         "it": "Un PC da ufficio usato che fa da cloud di famiglia."
@@ -177,7 +181,8 @@
       "status": "online",
       "year": "2026",
       "stack": "Rust / Ottetto",
-      "repo": null,
+      "repo": "palio",
+      "private": true,
       "hl": {
         "en": "A language of its own, compiled to a Game Boy Color ROM.",
         "it": "Un linguaggio tutto suo, compilato in una ROM per Game Boy Color."
@@ -233,7 +238,8 @@
       "status": "building",
       "year": "2026",
       "stack": "ESP32-S3 / Python",
-      "repo": null,
+      "repo": "radiocrini",
+      "private": true,
       "hl": {
         "en": "A voice assistant built for one person.",
         "it": "Un assistente vocale fatto per una persona sola."
@@ -282,7 +288,8 @@
       "status": "online",
       "year": "2026",
       "stack": "React / Supabase",
-      "repo": null,
+      "repo": "ghisa",
+      "private": true,
       "live": "https://ghisa.marcodellemarche.com",
       "hl": {
         "en": "Log a workout in a few taps, even offline.",
@@ -338,7 +345,8 @@
       "status": "online",
       "year": "2025",
       "stack": "Next.js / Sanity",
-      "repo": null,
+      "repo": "francescaferretti",
+      "private": true,
       "live": "https://francescaferretti.it",
       "hl": {
         "en": "She edits it, the site rebuilds itself.",
@@ -390,7 +398,8 @@
       "status": "off",
       "year": "2022",
       "stack": "SvelteKit",
-      "repo": null,
+      "repo": "archived-bologna",
+      "private": true,
       "hl": {
         "en": "Bologna, explained in Markdown.",
         "it": "Bologna, spiegata in Markdown."
@@ -428,6 +437,7 @@
       "year": "2026",
       "stack": "Go / S3",
       "repo": "cubbit-pages",
+      "private": false,
       "live": "https://s3.cubbit.eu/pages/index.html",
       "pushed": "2026-11-28",
       "hl": {
@@ -488,7 +498,8 @@
       "status": "online",
       "year": "2026",
       "stack": "Go / Chrome / S3",
-      "repo": null,
+      "repo": "cubbit-snap",
+      "private": true,
       "live": "https://snap.s3.cubbit.eu/index.html",
       "hl": {
         "en": "A website archive on a timeline.",

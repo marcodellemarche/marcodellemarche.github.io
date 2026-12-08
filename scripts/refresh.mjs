@@ -29,9 +29,14 @@ let changed = false;
 for (const p of data.projects) {
   const before = JSON.stringify(p);
   const repo = p.repo ? await repoInfo(p.repo) : null;
-  if (repo) p.pushed = repo.pushed_at.slice(0, 10);
+  if (repo) {
+    p.pushed = repo.pushed_at.slice(0, 10);
+    p.private = repo.private;
+  }
 
-  if (repo?.archived) {
+  if (p.pinned) {
+    p.status = p.pinned;
+  } else if (repo?.archived) {
     p.status = 'off';
   } else if (p.live) {
     p.status = (await isUp(p.live)) ? 'online' : 'off';
