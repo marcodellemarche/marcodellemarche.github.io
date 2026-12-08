@@ -19,7 +19,10 @@ async function isUp(url) {
 
 async function repoInfo(name) {
   const res = await fetch(`https://api.github.com/repos/${OWNER}/${name}`, { headers });
-  if (!res.ok) return null;
+  if (!res.ok) {
+    console.log(`${name}: GitHub answered ${res.status}`);
+    return null;
+  }
   return res.json();
 }
 
