@@ -31,7 +31,7 @@ let changed = false;
 
 for (const p of data.projects) {
   const before = JSON.stringify(p);
-  const repo = p.repo ? await repoInfo(p.repo) : null;
+  const repo = p.repo && !p.private ? await repoInfo(p.repo) : null;
   if (repo) {
     p.pushed = repo.pushed_at.slice(0, 10);
     p.private = repo.private;
