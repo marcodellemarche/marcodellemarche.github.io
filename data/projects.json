@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "projects": [
     {
       "id": "sibilla",
@@ -18,7 +18,7 @@
       "stack": "Go / Postgres",
       "repo": "sibilla",
       "private": false,
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-14",
       "hl": {
         "en": "Your own Supabase, one command.",
         "it": "Il tuo Supabase, con un comando."
